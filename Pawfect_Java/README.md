@@ -1,5 +1,4 @@
 PAWFECT - JAVA CONSOLE PET ADOPTION SYSTEM
-15 JAVA SOURCE FILES
 
 PROJECT OVERVIEW
 Pawfect is a beginner-friendly Java console application that demonstrates a simple
